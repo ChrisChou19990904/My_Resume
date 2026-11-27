@@ -702,8 +702,8 @@
                         </li>
 
                         <li>
-                            <strong>實時聲波視覺化與傅立葉頻譜分析（Oscilloscope & FFT）：</strong><br>
-                            利用 <code>Tone.Waveform</code> 與 <code>Tone.FFT</code> 節點搭建音訊管線（Audio Graph）。透過 HTML5 Canvas 與 <code>requestAnimationFrame</code> 實現雙視覺化模組：即時繪製時域振幅振動波形，並以快速傅立葉變換（FFT）將頻率訊號線性歸一化，渲染多頻段跳動的 Audio Spectrum 柱狀圖，直觀呈現音色諧波與能量分佈。
+                            <strong>三模態即時聲學視覺化與 88 鍵聲光瀑布流引擎（Canvas 2D / FFT）：</strong><br>
+                            基於 HTML5 Canvas 2D 與 <code>requestAnimationFrame</code> 構建高幀率（60 FPS）渲染管線：無需依賴第三方雲端服務，直接在瀏覽器端實作 <strong>SeeMusic 風格 88 鍵鋼琴瀑布流</strong>，採用<strong>視窗裁剪（Viewport Culling）</strong>優化長曲目渲染效能，將音符時間軸動態映射為下落空間座標並與即時轉調參數（<code>midi + transpose</code>）同步水平平移，同時建立速度與透明度衰減的<strong>粒子物理系統（Particle System）</strong>還原琴鍵敲擊火花；另串接 <code>Tone.Waveform</code> 與 <code>Tone.FFT</code> 節點，即時繪製時域振幅示波器與線性歸一化頻譜柱狀圖。
                         </li>
 
                         <li>
@@ -723,12 +723,12 @@
 
                         <li>
                             <strong>高質量演奏數據採集與 Python 自動化分治管線（Divide & Conquer Pipeline）：</strong><br>
-                            以雙拇指於行動裝置實彈錄製 53 首高難度特攝、靈幻經典與動漫樂曲（含 BPM 130+ 密集音符序列），採集保留人性微動態（Velocity 與 Time Offset）的原始 MIDI 數據。針對長篇曲目觸控人體工學疲勞與單點容錯率瓶頸，設計分治錄製流程，並<strong>自主研發 Python 自動化腳本（基於 <code>mido</code>）</strong>：跨軌道抽取有效音符、自動剪除錄音首尾等待空檔，並依據絕對物理時間重構 Delta Time，達成無縫緊密的二進位時間軸拼裝。
+                            以雙拇指於行動裝置實彈錄製 <strong>55 首</strong>高難度特攝、靈幻經典與動漫樂曲（含 BPM 130+ 密集音符序列），採集保留人性微動態（Velocity 與 Time Offset）的原始 MIDI 數據。針對長篇曲目觸控人體工學疲勞與單點容錯率瓶頸，設計分治錄製流程，並<strong>自主研發 Python 自動化腳本（基於 <code>mido</code>）</strong>：跨軌道抽取有效音符、自動剪除錄音首尾等待空檔，並依據絕對物理時間重構 Delta Time，達成無縫緊密的二進位時間軸拼裝。
                         </li>
 
                         <li>
                             <strong>底層二進制協定解構與多端視覺化派生架構（MIDI Protocol Pipeline）：</strong><br>
-                            深入解析 MIDI 1.0 十六進位狀態字節（Status Byte）與數據結構（Note On/Off、Velocity、Time Offset），對比傳統 MIDI 5-Pin DIN 串列傳輸與現代 USB/BLE 通訊模型。構建單一數據源（Single Source of Truth）派生管線，實作由雙拇指即時採集之標準 <code>.mid</code> 數據平行轉譯為印刷級五線譜（MuseScore）、物理重力碰撞動畫（Marble Music）及垂直瀑布流聲光粒子渲染（Synthesia / SeeMusic），並以響應式向量 SVG 手繪完整數據流拓撲架構。
+                            深入解析 MIDI 1.0 十六進位狀態字節（Status Byte）與數據結構（Note On/Off、Velocity、Time Offset），對比傳統 MIDI 5-Pin DIN 串列傳輸與現代 USB/BLE 通訊模型。構建單一數據源（Single Source of Truth）派生管線，實作由雙拇指即時採集之標準 <code>.mid</code> 數據跨平台轉譯為印刷級五線譜（MuseScore）、物理重力碰撞動畫（Marble Music）及外部/網頁端垂直瀑布流聲光渲染（SeeMusic / 自研 Canvas 引擎），並以響應式向量 SVG 手繪完整數據流拓撲架構。
                         </li>
 
                         <li>
