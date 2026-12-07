@@ -861,30 +861,34 @@
                 <li>
     <span class="project-title">
         <a href="https://chrischou19990904.github.io/jiangshi_vampire_zombie" target="_blank">
-            吸血鬼編年史：跨學科世界觀解構與互動知識庫（全 27 章專題網頁）
+            吸血鬼編年史：跨學科世界觀解構與互動知識庫（全 27 篇專題網頁）
         </a>
     </span><br>
-                    <span class="project-subtitle">技術棧：HTML5 / CSS3 (CSS Variables, Flexbox) / 原生 JavaScript (Vanilla JS) / Chart.js / RWD / Git</span>
+                    <span class="project-subtitle">技術棧：HTML5 / CSS3 (CSS Variables, Flexbox, Grid) / 原生 JavaScript (Vanilla JS) / Chart.js / RWD / Git</span>
                     <ul style="margin-top: 5px; margin-bottom: 5px; list-style-type: disc;">
                         <li>
-                            <strong>多頁面架構與全域導覽系統：</strong><br>
-                            獨立設計並部署包含 27 個關聯靜態頁面的大型知識庫。以原生 JavaScript 實作動態折疊選單與錨點導航（DOM 操作與狀態控制），建立雙向跨頁跳轉閉環；採用語意化 HTML5 標籤重構長文本，兼顧極高資訊密度與結構化檢索效率。
+                            <strong>跨學科內容策展與 27 篇知識體系架構：</strong><br>
+                            獨立撰寫並系統化建構 27 篇原創深度專文，將龐雜的流行文化文本拆解為四大知識模組：<strong>(1) 東西方不死生物演變與民俗考據</strong>（清代《子不語》跳殭、四大殭屍始祖偽神話拆解、港產靈幻片符號混種）；<strong>(2) 硬核自然科學與醫學除錯</strong>（從口腔微生物學、神經記憶重構、牛頓力學到糯米直鏈／支鏈澱粉分子結構解析）；<strong>(3) 歷史地理、古人類學與無神論批判</strong>（打破「該隱始祖論」與神學中心主義、歐洲化哥德基督教源流）；<strong>(4) 商業敘事與哲學分析</strong>（《暮光之城》《惡魔城》《避世潛藏》的戰力等級崩壞、資本主義隱喻與反出生主義倫理探討）。
                         </li>
                         <li>
-                            <strong>互動工具與多維數據視覺化（Chart.js）：</strong>
+                            <strong>多頁面資訊架構與全域導覽系統：</strong><br>
+                            為上述 27 個關聯靜態頁面建立高內聚的雙向跨頁引用閉環。以原生 JavaScript 實作動態折疊選單與目錄錨點跳轉（DOM 操作與狀態控制），結合語意化 HTML5 與結構化資訊卡片，兼顧極高文本密度與快速檢索體驗。
+                        </li>
+                        <li>
+                            <strong>輕量化互動工具與多維數據視覺化（Chart.js）：</strong>
                             <ul>
-                                <li><strong>雙向單位轉換器：</strong>透過原生 JS 監聽 input 事件，實作公制（cm）與英制（ft/in）即時雙向換算邏輯，精準對標歷史人體測繪數據。</li>
-                                <li><strong>高維度數據圖表：</strong>導入 Chart.js 實作多維雷達圖（神魔 vs 凡人戰力維度對比、認知神經架構模型），以及雙 Y 軸混合圖表（降雨量長條圖 + 紫外線指數折線圖），解決跨量級數據在單一座標軸上的壓扁失真問題。</li>
-                                <li><strong>純 CSS 流程圖與進度條：</strong>運用 CSS Flexbox 與自適應斷點實作響應式垂直流程圖（Flowchart）與比例能量條，零依賴第三方套件完成結構化歷史傳播路徑導引。</li>
+                                <li><strong>即時雙向單位轉換器：</strong>透過原生 JS 監聽 <code>input</code> 事件，實作公制（cm）與英制（ft/in）即時雙向換算，精準對標角色體型與考古測繪數據。</li>
+                                <li><strong>高維度數據圖表：</strong>依據內容導向架構選用輕量級 Chart.js（避免重型渲染引擎拖累載入效能），實作多維雷達圖（神魔 vs. 凡人戰力維度斷層、認知神經架構模型）與雙 Y 軸混合圖表（降雨量長條圖 + 紫外線指數折線圖），解決跨量級數據在單一座標軸上的壓扁失真問題。</li>
+                                <li><strong>純 CSS 流程圖與響應式圖庫網格：</strong>運用 CSS Flexbox 與 Grid（<code>auto-fit</code> / <code>minmax</code>）實作響應式垂直流程圖、比例能量條與多圖考據網格，零依賴第三方套件完成結構化視覺導引。</li>
                             </ul>
                         </li>
                         <li>
                             <strong>CSS 變數雙主題系統與無障礙設計（UI/UX & A11y）：</strong><br>
-                            利用 <code>:root</code> 與 CSS 變數（CSS Custom Properties）打造全站深淺雙色主題切換引擎。針對 WCAG 對比度規範重新配置超連結色彩（深色模式：暖金黃 <code>#ffb347</code>；淺色模式：深寶石藍 <code>#0056b3</code>），解決長篇閱讀與主題切換時的視覺疲勞與對比度不足痛點。
+                            利用 <code>:root</code> 與 CSS Custom Properties 打造全站深淺雙色主題切換引擎，統一導覽列與章節階層視覺規範；針對 WCAG 對比度標準重新配置超連結與容器色彩（深色模式：暖金黃 <code>#ffb347</code>；淺色模式：深寶石藍 <code>#0056b3</code>），消除長篇閱讀與主題切換時的視覺疲勞與低對比問題。
                         </li>
                         <li>
-                            <strong>異質影音節點管理與響應式排版（RWD）：</strong><br>
-                            全站集中管理超過 30 處第三方跨域媒體節點（YouTube / Bilibili iframe）。透過 <code>onloadedmetadata</code> 事件監聽動態獲取影片比例並調整容器渲染，結合 CSS Media Queries 徹底解決行動端垂直螢幕破版與溢出問題。
+                            <strong>異質媒體節點管理與響應式排版（RWD）：</strong><br>
+                            全站集中管理超過 30 處第三方跨域影音節點（YouTube / Bilibili iframe）及多語系翻譯元件。透過動態比例調整與 CSS Media Queries 斷點控制，確保高解析考據截圖、多欄比較表格與嵌入式播放器在行動端垂直螢幕下皆能自適應縮放不破版。
                         </li>
                     </ul>
                 </li>
